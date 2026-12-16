@@ -1,32 +1,32 @@
-# React + TypeScript + Vite
+# Lectoria-landing
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Landing page de Lectoria, la app que ayuda a los padres a formar el hábito lector en niños de 5 a 12 años con libros, juegos y Tori, su guía con inteligencia artificial.
 
-Currently, two official plugins are available:
+Hecha con React 19, TypeScript y Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Requisitos
 
-## React Compiler
+- Node.js 22 LTS (o 20.19 o superior)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Levantar en local
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Abre `http://localhost:5173`.
+
+## Comandos
+
+| Comando | Qué hace |
+| --- | --- |
+| `npm run dev` | Servidor de desarrollo |
+| `npm run build` | Compila para producción en `dist/` |
+| `npm run typecheck` | Revisa los tipos de TypeScript |
+| `npm run lint` | Revisa el código con oxlint |
+| `npm test` | Ejecuta las pruebas con Vitest |
+
+## Estado
+
+Base del proyecto lista: configuración, tokens de diseño y CI. Las secciones de la landing se construyen a partir de la identidad del prototipo en Figma.
