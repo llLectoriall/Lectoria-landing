@@ -99,6 +99,7 @@
   background: #fff;
   font-weight: 600;
   box-shadow: var(--shadow-card);
+  z-index: 3;
 }
 
 .hero__chip--streak {
@@ -221,12 +222,19 @@
 }
 
 @media (max-width: 520px) {
-  .hero__chip--streak {
-    left: -4px;
+  .hero__chip--streak,
+  .hero__chip--points {
+    display: none;
   }
 
-  .hero__chip--points {
-    right: -4px;
+  .hero__chip--comprehension {
+    bottom: 8%;
+    left: -6px;
+    padding: 0.5rem 0.8rem;
+  }
+
+  .hero__chip--comprehension strong {
+    font-size: 1.25rem;
   }
 
   .hero__tori {
