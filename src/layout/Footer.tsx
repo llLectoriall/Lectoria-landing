@@ -3,6 +3,8 @@ import { Logo } from '@/ui/Logo';
 
 import './Footer.css';
 
+const YEAR = new Date().getFullYear();
+
 export function Footer() {
   return (
     <footer className="footer">
@@ -23,7 +25,7 @@ export function Footer() {
         </p>
       </div>
       <div className="container footer__bottom">
-        <span>© {new Date().getFullYear()} Lectoria. Hecho en Perú.</span>
+        <span>© {YEAR} Lectoria. Hecho en Perú.</span>
       </div>
     </footer>
   );
