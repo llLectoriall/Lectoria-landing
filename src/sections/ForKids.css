@@ -1,0 +1,154 @@
+.kids {
+  overflow: hidden;
+}
+
+.kids__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-4);
+}
+
+.kids__card {
+  display: grid;
+  gap: var(--space-2);
+  height: 100%;
+  padding: var(--space-4);
+  border-radius: 28px;
+  transition: transform 0.2s ease;
+}
+
+.kids__card:hover {
+  transform: translateY(-6px) rotate(-1deg);
+}
+
+.kids__card h3 {
+  font-size: 1.2rem;
+}
+
+.kids__card p {
+  color: var(--color-ink-soft);
+}
+
+.kids__icon {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: var(--space-2);
+  border-radius: 20px;
+  color: #fff;
+}
+
+.kids__card--sky {
+  background: var(--color-sky-100);
+}
+
+.kids__card--sky .kids__icon {
+  background: var(--color-sky-500);
+}
+
+.kids__card--grape {
+  background: var(--color-grape-100);
+}
+
+.kids__card--grape .kids__icon {
+  background: var(--color-grape-500);
+}
+
+.kids__card--sun {
+  background: var(--color-sun-100);
+}
+
+.kids__card--sun .kids__icon {
+  background: var(--color-sun-500);
+}
+
+.kids__card--berry {
+  background: var(--color-berry-100);
+}
+
+.kids__card--berry .kids__icon {
+  background: var(--color-berry-500);
+}
+
+.kids__trivia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  align-items: center;
+  margin-top: var(--space-5);
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.kids__trivia-copy {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+}
+
+.kids__trivia-copy h3 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.kids__trivia-copy p {
+  color: var(--color-ink-soft);
+}
+
+.kids__quiz {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border-radius: 24px;
+  background: linear-gradient(160deg, var(--color-grape-500), #6d28d9);
+  color: #fff;
+}
+
+.kids__quiz strong {
+  margin-bottom: var(--space-2);
+  font-size: 1.05rem;
+}
+
+.kids__quiz span {
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  background: rgb(255 255 255 / 0.14);
+}
+
+.kids__quiz .is-correct {
+  background: var(--color-leaf-500);
+  font-weight: 600;
+}
+
+.kids__sparkle {
+  position: absolute;
+  color: var(--color-sun-500);
+}
+
+.kids__sparkle--1 {
+  width: 26px;
+  top: 8%;
+  left: 8%;
+}
+
+.kids__sparkle--2 {
+  width: 18px;
+  top: 14%;
+  right: 12%;
+  color: var(--color-grape-500);
+}
+
+@media (max-width: 960px) {
+  .kids__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .kids__trivia {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .kids__grid {
+    grid-template-columns: 1fr;
+  }
+}
