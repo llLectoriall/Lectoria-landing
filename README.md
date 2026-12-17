@@ -19,7 +19,7 @@ Abre `http://localhost:5173`.
 
 ### Lista de espera
 
-El formulario guarda a las familias en la tabla `waitlist` de Supabase. Copia `.env.example` a `.env.local` y completa `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY`. Sin esas variables, en desarrollo el envío se simula para poder probar el formulario, y en producción muestra un aviso de que la lista aún no está disponible.
+El formulario guarda a las familias en la tabla `waitlist` de Supabase. Copia `.env.example` a `.env.local` y completa `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` (Project Settings > API Keys). Sin esas variables, en desarrollo el envío se simula para poder probar el formulario, y en producción muestra un aviso de que la lista aún no está disponible.
 
 ## Comandos
 

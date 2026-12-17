@@ -1,7 +1,7 @@
 import type { WaitlistEntry } from '@/domain/waitlist';
 
 const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL as string | undefined;
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
+const SUPABASE_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string | undefined;
 
 export class WaitlistError extends Error {}
 
@@ -10,7 +10,7 @@ export class WaitlistError extends Error {}
  * Sin las variables de Supabase, en desarrollo solo simula el envío para poder probar el formulario.
  */
 export async function joinWaitlist(entry: WaitlistEntry): Promise<void> {
-  if (!SUPABASE_URL || !SUPABASE_ANON_KEY) {
+  if (!SUPABASE_URL || !SUPABASE_KEY) {
     if (import.meta.env.DEV) {
       console.info('[waitlist] Supabase no está configurado; envío simulado:', entry.email);
       await new Promise((resolve) => setTimeout(resolve, 600));
@@ -22,8 +22,8 @@ export async function joinWaitlist(entry: WaitlistEntry): Promise<void> {
   const response = await fetch(`${SUPABASE_URL}/rest/v1/waitlist`, {
     method: 'POST',
     headers: {
-      apikey: SUPABASE_ANON_KEY,
-      Authorization: `Bearer ${SUPABASE_ANON_KEY}`,
+      // Las claves publicables de Supabase van solo en `apikey`, no como token Bearer.
+      apikey: SUPABASE_KEY,
       'Content-Type': 'application/json',
       Prefer: 'return=minimal',
     },
