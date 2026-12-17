@@ -1,0 +1,171 @@
+.waitlist__panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-5);
+  align-items: center;
+  padding: clamp(2rem, 5vw, 4rem);
+  border-radius: 36px;
+  background: linear-gradient(140deg, #7dd3fc, var(--color-sky-500) 55%, #0ea5e9);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.waitlist__copy {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+  color: var(--color-sky-900);
+}
+
+.waitlist__copy h2 {
+  font-size: clamp(1.9rem, 4vw, 2.75rem);
+}
+
+.waitlist__copy p {
+  font-size: 1.1rem;
+}
+
+.waitlist__form,
+.waitlist__success {
+  display: grid;
+  gap: var(--space-3);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 24px 48px rgb(12 74 110 / 0.25);
+}
+
+.waitlist__form > label,
+.waitlist__form fieldset {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.waitlist__form > label > span,
+.waitlist__form legend {
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  padding: 0;
+  margin-bottom: 0.35rem;
+}
+
+.waitlist__form input:not([type='radio'], [type='checkbox']) {
+  padding: 0.85rem 1rem;
+  border: 2px solid var(--color-border);
+  border-radius: 14px;
+  font: inherit;
+  transition: border-color 0.15s ease;
+}
+
+.waitlist__form input:focus {
+  outline: none;
+  border-color: var(--color-sky-500);
+}
+
+.waitlist__form input[aria-invalid='true'] {
+  border-color: #e11d48;
+}
+
+.waitlist__form small,
+.waitlist__error {
+  color: #be123c;
+  font-size: var(--font-size-sm);
+}
+
+.waitlist__ages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.waitlist__ages label {
+  position: relative;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-soft);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.waitlist__ages label:has(input:focus-visible) {
+  outline: 3px solid var(--color-sun-500);
+  outline-offset: 2px;
+}
+
+.waitlist__ages label.is-selected {
+  background: var(--color-sky-700);
+  color: #fff;
+}
+
+.waitlist__ages input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.waitlist__consent {
+  display: flex !important;
+  align-items: flex-start;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--color-ink-soft);
+}
+
+.waitlist__consent input {
+  margin-top: 0.25rem;
+  accent-color: var(--color-sky-700);
+}
+
+.waitlist__success {
+  justify-items: center;
+  text-align: center;
+  color: var(--color-ink);
+}
+
+.waitlist__success svg {
+  color: var(--color-sun-500);
+}
+
+.waitlist__cloud {
+  position: absolute;
+  z-index: -1;
+  opacity: 0.35;
+}
+
+.waitlist__cloud--1 {
+  width: 220px;
+  top: -30px;
+  right: 30%;
+}
+
+.waitlist__cloud--2 {
+  width: 160px;
+  bottom: 10px;
+  left: -40px;
+}
+
+.waitlist__sparkle {
+  position: absolute;
+  top: 12%;
+  left: 46%;
+  width: 26px;
+  color: #fde68a;
+  z-index: -1;
+}
+
+@media (max-width: 900px) {
+  .waitlist__panel {
+    grid-template-columns: 1fr;
+  }
+
+  .waitlist__copy {
+    justify-items: center;
+    text-align: center;
+  }
+}
