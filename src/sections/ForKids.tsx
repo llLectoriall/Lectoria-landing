@@ -52,10 +52,10 @@ export function ForKids() {
               </p>
             </div>
             <div className="kids__quiz" aria-hidden="true">
-              <strong>¿Qué le regalaron las rayas al hombre herido?</strong>
-              <span>Un bote para cruzar el río</span>
-              <span className="is-correct">Protección en el agua toda la noche</span>
-              <span>Un mapa de la selva</span>
+              <strong>¿Quiénes defendieron al hombre en el paso del Yabebirí?</strong>
+              <span>Los yacarés</span>
+              <span className="is-correct">Las rayas del río</span>
+              <span>Los loros</span>
             </div>
           </div>
         </Reveal>

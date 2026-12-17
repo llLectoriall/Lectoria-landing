@@ -40,7 +40,7 @@ export function PhoneMockup() {
 
         <div className="phone__chat">
           <span className="phone__avatar">T</span>
-          <p>¿Sabías que el loro pelado aparece en el cuento 3? ¡Descubre por qué!</p>
+          <p>En “El loro pelado” un loro se queda sin plumas. ¿Descubrimos por qué?</p>
         </div>
 
         <nav className="phone__nav">
