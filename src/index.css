@@ -195,3 +195,7 @@ p {
 section[id] {
   scroll-margin-top: 72px;
 }
+
+.section-heading--left {
+  justify-items: start;
+}
