@@ -32,7 +32,7 @@ export function ForParents() {
                 Acompáñalo <span className="highlight">sin tener que insistir</span>
               </>
             }
-            description="Desde tu zona de padres ves cómo avanza, propones retos y pones las reglas de pantalla. Él solo ve una aventura."
+            description="Desde tu zona de padres ves cómo avanza, propones retos y pones las reglas de pantalla. Para tu hijo, en cambio, todo es una aventura."
           />
           <div className="parents__features">
             {parentFeatures.map((feature, index) => {
