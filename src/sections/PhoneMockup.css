@@ -1,0 +1,179 @@
+.phone {
+  position: relative;
+  width: 272px;
+  height: 560px;
+  padding: 12px;
+  border-radius: 44px;
+  background: #191a27;
+  box-shadow:
+    0 30px 60px rgb(12 74 110 / 0.3),
+    inset 0 0 0 2px #2f3146;
+}
+
+.phone__notch {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  width: 84px;
+  height: 22px;
+  border-radius: var(--radius-pill);
+  background: #191a27;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.phone__screen {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  padding: 46px 14px 12px;
+  border-radius: 34px;
+  background: linear-gradient(180deg, var(--color-sky-50) 0%, #fff 60%);
+  overflow: hidden;
+  font-size: 12px;
+}
+
+.phone__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.phone__header small {
+  display: block;
+  color: var(--color-ink-soft);
+}
+
+.phone__header strong {
+  font-size: 18px;
+}
+
+.phone__streak {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-sun-100);
+  color: var(--color-sun-700);
+  font-weight: 700;
+}
+
+.phone__book {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.phone__cover {
+  display: grid;
+  place-items: center;
+  flex: 0 0 58px;
+  height: 78px;
+  border-radius: 10px;
+  background: linear-gradient(160deg, #34be9c, #0f766e);
+  color: #fff;
+}
+
+.phone__book-info {
+  display: grid;
+  gap: 4px;
+  flex: 1;
+}
+
+.phone__book-info small {
+  color: var(--color-ink-soft);
+  font-size: 10px;
+}
+
+.phone__progress {
+  height: 7px;
+  border-radius: var(--radius-pill);
+  background: var(--color-sky-100);
+  overflow: hidden;
+}
+
+.phone__progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-sky-500);
+}
+
+.phone__mission {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, var(--color-grape-500), #6d28d9);
+  color: #fff;
+}
+
+.phone__mission-tag {
+  justify-self: start;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: rgb(255 255 255 / 0.2);
+  font-size: 10px;
+}
+
+.phone__mission-reward {
+  justify-self: start;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-sun-500);
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.phone__chat {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.phone__avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-sky-500);
+  color: #fff;
+  font-weight: 700;
+}
+
+.phone__chat p {
+  padding: 8px 10px;
+  border-radius: 4px 14px 14px 14px;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+}
+
+.phone__nav {
+  display: flex;
+  justify-content: space-around;
+  margin-top: auto;
+  padding: 8px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: var(--shadow-card);
+  color: var(--color-ink-soft);
+}
+
+.phone__nav span {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+}
+
+.phone__nav .is-active {
+  background: var(--color-sky-500);
+  color: #fff;
+}
