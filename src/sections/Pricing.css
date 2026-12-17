@@ -1,0 +1,125 @@
+.pricing {
+  background: var(--color-surface);
+}
+
+.pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+  align-items: stretch;
+}
+
+.pricing__grid > .reveal {
+  height: 100%;
+}
+
+.pricing__plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  height: 100%;
+  padding: var(--space-5) var(--space-4);
+  border-radius: 28px;
+  background: var(--color-bg);
+  box-shadow: inset 0 0 0 2px var(--color-border);
+}
+
+.pricing__plan--featured {
+  background: linear-gradient(170deg, var(--color-sky-700), var(--color-sky-900));
+  color: #fff;
+  box-shadow: 0 24px 48px rgb(12 74 110 / 0.3);
+  transform: translateY(-12px);
+}
+
+.pricing__tag {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  padding: 0.3rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-sun-500);
+  color: var(--color-ink);
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  transform: translateX(-50%);
+}
+
+.pricing__plan h3 {
+  font-size: 1.4rem;
+}
+
+.pricing__description {
+  color: var(--color-ink-soft);
+}
+
+.pricing__plan--featured .pricing__description {
+  color: #cbe7f7;
+}
+
+.pricing__price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+}
+
+.pricing__price strong {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.pricing__currency {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.pricing__period {
+  color: var(--color-ink-soft);
+}
+
+.pricing__plan--featured .pricing__period {
+  color: #cbe7f7;
+}
+
+.pricing__plan ul {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0 0 var(--space-3);
+  padding: 0;
+  list-style: none;
+  flex: 1;
+}
+
+.pricing__plan li {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.pricing__plan li svg {
+  flex: 0 0 auto;
+  margin-top: 0.2rem;
+  color: var(--color-leaf-500);
+}
+
+.pricing__plan--featured li svg {
+  color: var(--color-sun-500);
+}
+
+.pricing__note {
+  margin-top: var(--space-5);
+  text-align: center;
+  color: var(--color-ink-soft);
+  font-size: var(--font-size-sm);
+}
+
+@media (max-width: 900px) {
+  .pricing__grid {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+    margin-inline: auto;
+  }
+
+  .pricing__plan--featured {
+    transform: none;
+  }
+}
