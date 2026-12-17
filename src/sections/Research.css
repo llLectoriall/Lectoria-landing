@@ -29,9 +29,9 @@
 }
 
 .research__stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-4);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
   margin-top: var(--space-3);
 }
 
