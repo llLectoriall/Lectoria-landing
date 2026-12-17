@@ -3,9 +3,17 @@
   /* Marca */
   --color-sky-500: #38bdf8;
   --color-sky-600: #0ea5e9;
+  --color-sky-700: #0369a1;
+  --color-sky-900: #0c4a6e;
   --color-sky-100: #e0f2fe;
+  --color-sky-50: #f0f9ff;
   --color-sun-500: #f59e0b;
+  --color-sun-700: #b45309;
   --color-sun-100: #fef3c7;
+  --color-berry-500: #f472b6;
+  --color-berry-100: #fce7f3;
+  --color-grape-500: #8b5cf6;
+  --color-grape-100: #ede9fe;
   --color-leaf-500: #34be9c;
   --color-leaf-100: #d1fae5;
 
