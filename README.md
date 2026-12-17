@@ -17,6 +17,10 @@ npm run dev
 
 Abre `http://localhost:5173`.
 
+### Lista de espera
+
+El formulario guarda a las familias en la tabla `waitlist` de Supabase. Copia `.env.example` a `.env.local` y completa `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY`. Sin esas variables, en desarrollo el envío se simula para poder probar el formulario, y en producción muestra un aviso de que la lista aún no está disponible.
+
 ## Comandos
 
 | Comando | Qué hace |
@@ -27,6 +31,10 @@ Abre `http://localhost:5173`.
 | `npm run lint` | Revisa el código con oxlint |
 | `npm test` | Ejecuta las pruebas con Vitest |
 
+## Secciones
+
+Hero con vista previa de la app, obstáculos de los padres, cómo funciona, funciones para niños (con ejemplo de trivia), Tori, panel de padres, biblioteca, hallazgos de la investigación, precios, preguntas frecuentes y lista de espera. Los textos están en `src/content/landing.ts`.
+
 ## Estado
 
-Base del proyecto lista: configuración, tokens de diseño y CI. Las secciones de la landing se construyen a partir de la identidad del prototipo en Figma.
+La landing está completa y es responsive. Falta conectar la lista de espera a Supabase cuando se cree el proyecto en Lectoria-backend.
