@@ -14,7 +14,7 @@ export function Research() {
             <span className="eyebrow research__eyebrow">Diseñado con familias</span>
             <h2>Lectoria nace de escuchar a padres como tú</h2>
             <p>
-              Investigamos durante meses con familias y especialistas en psicología infantil. Cada función responde a algo
+              Para diseñarla entrevistamos a familias y a especialistas en psicología infantil, y probamos los prototipos con padres. Cada función responde a algo
               que nos contaron.
             </p>
             <div className="research__stats">
