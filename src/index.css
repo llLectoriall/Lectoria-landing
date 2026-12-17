@@ -32,6 +32,7 @@ a {
 h1,
 h2,
 h3 {
+  isolation: isolate;
   line-height: 1.15;
   letter-spacing: -0.02em;
   margin: 0;
