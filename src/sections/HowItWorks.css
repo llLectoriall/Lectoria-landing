@@ -1,0 +1,74 @@
+.how {
+  background: var(--color-surface);
+}
+
+.how__steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.how__steps::before {
+  content: '';
+  position: absolute;
+  top: 36px;
+  left: 16%;
+  right: 16%;
+  border-top: 3px dashed var(--color-sky-100);
+}
+
+.how__step {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: var(--space-3);
+  text-align: center;
+}
+
+.how__step p {
+  color: var(--color-ink-soft);
+  max-width: 20rem;
+}
+
+.how__step h3 {
+  font-size: 1.25rem;
+}
+
+.how__number {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 24px;
+  background: var(--color-sky-500);
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  box-shadow: 0 8px 0 var(--color-sky-700);
+  transform: rotate(-4deg);
+}
+
+.how__steps li:nth-child(2) .how__number {
+  background: var(--color-sun-500);
+  box-shadow: 0 8px 0 var(--color-sun-700);
+  transform: rotate(3deg);
+}
+
+.how__steps li:nth-child(3) .how__number {
+  background: var(--color-leaf-500);
+  box-shadow: 0 8px 0 #0f766e;
+}
+
+@media (max-width: 820px) {
+  .how__steps {
+    grid-template-columns: 1fr;
+  }
+
+  .how__steps::before {
+    display: none;
+  }
+}
