@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/cuenta-confirmada", "destination": "/index.html" }]
+}
