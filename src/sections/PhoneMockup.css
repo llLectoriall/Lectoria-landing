@@ -1,5 +1,6 @@
 .phone {
   position: relative;
+  text-align: left;
   width: 272px;
   height: 560px;
   padding: 12px;
